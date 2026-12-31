@@ -93,7 +93,7 @@ The main objective of this project is to understand containerization, applicatio
 ## Repository Structure
 
 ```text
-python-web-app/
+django-web-app/
 │
 ├── Dockerfile
 ├── requirements.txt
